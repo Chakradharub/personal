@@ -279,6 +279,10 @@ body {
    PROFESSIONAL PAGE
 ======================================== */
 
+.about-main{
+  padding-bottom: 20px;
+}
+
 .professional-page {
   min-height: 100vh;
 
@@ -304,8 +308,6 @@ body {
 }
 
 .hello-section {
-  min-height: 55vh;
-
   display: flex;
 
   flex-direction: column;
@@ -371,7 +373,7 @@ body {
 ======================================== */
 
 .cv-section {
-  padding-top: 50px;
+  padding-top: 20px;
 }
 
 .cv-placeholder {
@@ -413,6 +415,50 @@ body {
   color: #777;
 
   line-height: 1.7;
+}
+
+/* ========================================
+    Skills Section
+======================================== */
+.skills-section {
+  margin-top: 60px;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.skill-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 90px;                            /* fixed rectangle height */
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  background: transparent;
+  cursor: default;
+  user-select: none;
+  transition: background-color 0.25s ease;
+}
+
+.skill-box:hover {
+  background-color: #00ff66;
+}
+
+.skill-box img {
+  width: 40px;
+  height: 40px;
+  max-width: 100%;
+  object-fit: contain;
+  pointer-events: none;
+  user-select: none;
+  background: #fff;
+  border-radius: 6px;
+  padding: 4px;
+
 }
 
 /* ========================================
@@ -803,11 +849,10 @@ body {
 }
 
 .timeline-company {
-  color: #00ff66;
-
-  font-family: monospace;
-
+  
   margin-bottom: 30px;
+
+  font-size: 25px;
 }
 
 .timeline-description {

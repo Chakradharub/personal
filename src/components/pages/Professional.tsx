@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import CVTimeline from "../CVTimeline";
+import Skills from "../Skills";
 
 function Professional() {
   const [searchParams] = useSearchParams();
@@ -60,30 +61,30 @@ function Professional() {
         <section className="about-section">
 
           <div className="section-heading">
-            <span className="section-number">
-              01
-            </span>
 
-            <h2>
+            <h1>
               About Me
-            </h2>
+            </h1>
           </div>
 
           <div className="about-content">
             <div className="about-main">
               <p>
-               Something
+               Cloud-focused Full Stack Developer with almost 5 years of experience building scalable web applications. 
+Specialist in Java Spring Boot, Python, AWS, NodeJS, PostgreSQL and Microservices with a background in 
+ServiceNow and DevOps. Proven track record of delivering internal tools and optimizing cloud infrastructure for 
+large-scale corporate environments.
               </p>
             </div>
 
             <div className="about-details">
               <div className="detail">
-                <span>Based in </span>
-                <strong>Newcastle upon Tyne(The Toon), England</strong>
+                <span>Currently based in </span>
+                <strong>Mumbai, India</strong>
               </div>
               <div className="detail">
                 <span>Specialisation </span>
-                <strong>Full Stack Developer who hates CSS</strong>
+                <strong>Full Stack Developer</strong>
               </div>
               <div className="detail">
                 <span>Experience </span>
@@ -93,17 +94,23 @@ function Professional() {
           </div>
         </section>
 
+        {/* Skills */}
+        <Skills />
+        <section className="skill-section"> 
+          <h1>
+            Skills
+          </h1>
+          
+        </section>
+
         {/* CV */}
         <section className="cv-section">
 
   <div className="section-heading">
-    <span className="section-number">
-      02
-    </span>
 
-    <h2>
-      Curriculum Vitae
-    </h2>
+    <h1>
+      Education and Experience
+    </h1>
   </div>
 
   <CVTimeline />

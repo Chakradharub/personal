@@ -1,7 +1,7 @@
 import { useState, type ChangeEvent } from "react";
 
 type Experience = {
-  year: number;
+  year: string;
   title: string;
   company: string;
   description: string;
@@ -9,39 +9,43 @@ type Experience = {
 
 const experiences: Experience[] = [
   {
-    year: 2022,
-    title: "Starting Point",
-    company: "Your Organisation",
-    description:
-      "Describe where your professional journey began.",
+    year: "2016 - 2020",
+    title: "Undergrad",
+    company: "NMIMS University (India)",
+    description: "Completed my Bachelor in Technolgy (Btech) in Electronics and Telecommunication.",
   },
   {
-    year: 2023,
-    title: "Earlier Experience",
-    company: "Your Company",
+    year: "2019",
+    title: "Internship",
+    company: "TATA Power (India)",
+    description: "Interned under TATA Power, learning about SCADA Systems and their Industrial use. Also learnt about the actual implementation of OSI model, splicing of optic fiber cables, functioning of SOC in a power plant along with the combined use in the industry and how to manage the systems",
+  },
+  {
+    year: "FEB 2020",
+    title: "Internship",
+    company: "DIAT (India)",
+    description: "Completed a Cyber security course with Defense Institute of Advanced Technology (DIAT) which covered the basics and intermediate topics of cybersecurity such as network security, security of windows and Linux OS, Android and iOS security, web attacks and much more. Learnt how to recognize those attacks, along with methods to mitigate them.",
+  },
+  {
+    year: "2020 - 2022",
+    title: "System Engineer",
+    company: "Infosys Ltd (India)",
     description:
       "Describe what you were doing and what you learned during this period.",
   },
   {
-    year: 2024,
-    title: "Professional Development",
-    company: "Your Organisation",
+    year: "2023 - 2024",
+    title: "Postgrad",
+    company: "University of Hertforshire (England)",
     description:
-      "Describe the projects, responsibilities, qualifications, or experiences you gained.",
+      "Completed my Masters in Science (M.S.) in Computer Science.",
   },
   {
-    year: 2025,
-    title: "Previous Role",
-    company: "Previous Company",
+    year: "2025 - 2026",
+    title: "Digital Technology",
+    company: "Baker Hughes (England)",
     description:
       "Describe the experience and skills you gained during this year.",
-  },
-  {
-    year: 2026,
-    title: "Current Role",
-    company: "Your Company",
-    description:
-      "Describe what you are currently doing, your responsibilities, and what you are learning.",
   },
 ];
 
@@ -67,16 +71,7 @@ function CVTimeline() {
         <div className="timeline-line" />
 
         {/* Slider */}
-        <input
-          type="range"
-          min="0"
-          max={experiences.length - 1}
-          step="1"
-          value={selectedIndex}
-          onChange={handleSliderChange}
-          className="timeline-slider"
-          aria-label="CV timeline"
-        />
+        <input type="range" min="0" max={experiences.length - 1} step="1" value={selectedIndex} onChange={handleSliderChange} className="timeline-slider" aria-label="CV timeline"/>
 
         {/* Years */}
         <div className="timeline-years">
