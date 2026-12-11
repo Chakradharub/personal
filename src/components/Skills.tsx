@@ -1,3 +1,6 @@
+import awsImg from "../images/aws.jpg";
+import servicenowImg from "../images/servicenow.jpg";
+
 interface Skill {
   name: string;
   icon: string;
@@ -10,7 +13,7 @@ const skills: Skill[] = [
   { name: "Spring Boot", icon: "spring/spring-original.svg" },
   { name: "Python", icon: "python/python-original.svg" },
   { name: "Flask", icon: "flask/flask-original.svg" },
-  { name: "AWS", icon: "amazonwebservices/amazonwebservices-plain-wordmark.svg" },
+  { name: "AWS", icon: awsImg },
   { name: "Node.js", icon: "nodejs/nodejs-original.svg" },
   { name: "Angular", icon: "angular/angular-original.svg" },
   { name: "React", icon: "react/react-original.svg" },
@@ -19,11 +22,14 @@ const skills: Skill[] = [
   { name: "Git", icon: "git/git-original.svg" },
   { name: "Linux", icon: "linux/linux-original.svg" },
   { name: "Maven", icon: "maven/maven-original.svg" },
-  { name: "ServiceNow", icon: "https://cdn.simpleicons.org/servicenow/81B5A1" },
+  { name: "ServiceNow", icon: servicenowImg },
 ];
 
+
 const getSkillIconUrl = (skill: Skill): string =>
-  skill.icon.startsWith("http") ? skill.icon : `${DEVICON_BASE}${skill.icon}`;
+  /^(https?:|\/|data:)/.test(skill.icon)
+    ? skill.icon
+    : `${DEVICON_BASE}${skill.icon}`;
 
 function Skills() {
   return (

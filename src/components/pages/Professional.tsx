@@ -52,7 +52,7 @@ function Professional() {
           </h1>
 
           <p className="intro-text">
-            Welcome to my professional space.
+            Welcome to The Matrix. This is my professional page.
           </p>
 
         </div>
@@ -96,12 +96,6 @@ large-scale corporate environments.
 
         {/* Skills */}
         <Skills />
-        <section className="skill-section"> 
-          <h1>
-            Skills
-          </h1>
-          
-        </section>
 
         {/* CV */}
         <section className="cv-section">
