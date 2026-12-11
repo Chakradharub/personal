@@ -317,6 +317,10 @@ body {
   align-items: flex-start;
 }
 
+.section-heading{
+  margin-top: 0px;
+}
+
 .matrix-symbol {
   color: #00ff66;
 
@@ -417,48 +421,46 @@ body {
   line-height: 1.7;
 }
 
-/* ========================================
-    Skills Section
-======================================== */
-.skills-section {
-  margin-top: 60px;
+.cv-timeline a.timeline-read-more,
+.experience-details a.timeline-read-more {
+  color: #00ff66;
+  text-decoration: none;
 }
 
-.skills-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 16px;
-  margin-top: 24px;
+.cv-timeline a.timeline-read-more:visited,
+.experience-details a.timeline-read-more:visited {
+  color: #00ff66;   /* stops the purple "visited" colour */
 }
 
-.skill-box {
+.cv-timeline a.timeline-read-more:hover,
+.experience-details a.timeline-read-more:hover {
+  text-decoration: underline;
+}
+
+.timeline-heading {
   display: flex;
   align-items: center;
-  justify-content: center;
-  height: 90px;                            /* fixed rectangle height */
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  border-radius: 8px;
-  background: transparent;
-  cursor: default;
-  user-select: none;
-  transition: background-color 0.25s ease;
+  gap: 16px;
+  margin-bottom: 12px;
 }
 
-.skill-box:hover {
-  background-color: #00ff66;
+.timeline-heading h3,
+.timeline-heading .timeline-company {
+  margin: 0;
 }
 
-.skill-box img {
-  width: 40px;
-  height: 40px;
-  max-width: 100%;
+.institution-logo {
+  width: 150px;
+  height: 150px;
+  flex-shrink: 0;
   object-fit: contain;
-  pointer-events: none;
+  border-radius: 8px;
   user-select: none;
-  background: #fff;
-  border-radius: 6px;
-  padding: 4px;
+}
 
+.experience-detail-header h3 {
+  margin-top: 20px;
+  color: #00ff66;
 }
 
 /* ========================================
@@ -874,4 +876,97 @@ body {
     opacity: 1;
     transform: translateY(0);
   }
+}
+
+/* ========================================
+    Skills Section
+======================================== */
+
+/* ===== Skills section ===== */
+.skills-section {
+  margin-top: 60px;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 50px);   /* 5 per row, 50px squares */
+  justify-content: space-between;           /* spread each row across full width */
+  row-gap: 14px;
+  margin-top: 24px;
+}
+
+.skill-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  aspect-ratio: 1 / 1;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  overflow: hidden;
+  cursor: default;
+  user-select: none;
+  transition: background-color 0.25s ease;
+}
+
+.skills-section .skill-box img {
+  width: 42px;
+  height: 42px;
+  max-width: 42px;
+  max-height: 42px;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+  flex-shrink: 0;
+  pointer-events: none;
+  user-select: none;
+}
+
+.skill-box:hover {
+  background-color: #00ff66;
+}
+
+.skill-icons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+/* Icon size is forced so no SVG can override it (fixes Maven) */
+.skills-section .skill-box .skill-icons img {
+  width: 26px !important;
+  height: 26px !important;
+  max-width: 26px;
+  max-height: 26px;
+  flex-shrink: 0;
+  object-fit: contain;
+  pointer-events: none;                     /* clicks/drags do nothing */
+  user-select: none;
+}
+
+/* HTML/CSS square holds two icons, so make them smaller */
+.skills-section .skill-box .skill-icons.multi img {
+  width: 18px !important;
+  height: 18px !important;
+  max-width: 18px;
+  max-height: 18px;
+}
+
+/* Dark logos: white normally, black on the green hover so they stay visible */
+.skill-box img.invert {
+  filter: brightness(0) invert(1);
+}
+
+.skill-box:hover img.invert {
+  filter: brightness(0);
+}
+
+/* Shown only if an icon fails to load */
+.skill-fallback {
+  font-size: 0.6rem;
+  text-align: center;
+  padding: 2px;
 }
