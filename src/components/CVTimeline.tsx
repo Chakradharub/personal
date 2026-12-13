@@ -28,7 +28,7 @@ const experiences: Experience[] = [
     details: [
       "Completed my Bachelor in Technology (BTech) in Electronics and Telecommunication.",
       "Project completed during this time: Speaker Diarizationusing Machine Learning - This project takes in an audio sample as input and separates it into different number of audio output, each audio containing the speech of every unique speaker in the input ",
-      "Identified different speakers using Hidden Markov Chains (HMMs), then used Macine learning to separate and sort them"
+      "Identified different speakers using Hidden Markov Chains (HMMs), then used Macine learning to separate and sort them",
     ],
   },
   {
@@ -55,6 +55,7 @@ const experiences: Experience[] = [
     details: [
       "Completed a Cyber security course with Defense Institute of Advanced Technology (DIAT) which covered the basics and intermediate topics of cybersecurity such as network security, security of Windows and Linux OS, Android and iOS security, web attacks and much more.",
       "Learnt how to recognize those attacks, along with methods to mitigate them.",
+      "This internship was completed online",
     ],
   },
   {
@@ -66,10 +67,10 @@ const experiences: Experience[] = [
     description:
       "Worked as a ServiceNow System admin, then moved to Python-React based Full stack project",
     details: [
-    "Developed cloud-based solutions using ReactJS and Python Flask, managing complex data architectures in PostgreSQL for an internal web-application maintaining 99.9% uptime",
-    "Built custom ServiceNow portal pages and implemented automated incident management workflows, reducing developer dependency for end-users",
-    "Engineered DevOps processes within ServiceNow (Quebec, Rome, San Diego versions), improving system security and breach protection protocols",
-    "Resolved high-priority server issues using Linux to maintain stable production environments.",
+      "Developed cloud-based solutions using ReactJS and Python Flask, managing complex data architectures in PostgreSQL for an internal web-application maintaining 99.9% uptime",
+      "Built custom ServiceNow portal pages and implemented automated incident management workflows, reducing developer dependency for end-users",
+      "Engineered DevOps processes within ServiceNow (Quebec, Rome, San Diego versions), improving system security and breach protection protocols",
+      "Resolved high-priority server issues using Linux to maintain stable production environments.",
     ],
   },
   {
@@ -82,7 +83,7 @@ const experiences: Experience[] = [
     details: [
       "Completed my Masters in Science (M.S.) in Computer Science.",
       "Project completed during this time: Optimization of cold start in FaaS in cloud development - This project aims to optimize the cold start process in serverless cloud technology (FaaS) so that latency time in the processing of the initial request can be reduced.",
-      "Makes use of asynchronized functions, schedule jobs and caching to reduce the cold starts"
+      "Makes use of asynchronized functions, schedule jobs and caching to reduce the cold starts",
     ],
   },
   {
@@ -95,11 +96,11 @@ const experiences: Experience[] = [
       "Worked as a Full stack developer and maintained a Java-Angular based internal application",
     details: [
       "Developed and maintained internal web applications using a technical stack of Java Spring Boot, AngularJS, and PostgreSQL on AWS, on MVC architecture, incorporating microservices into it.",
-    "Implemented automated CI/CD pipelines using AWS CodePipeline, CodeBuild, and CodeDeploy, reducing deployment times and ensuring consistent code quality, maintaining 99.9% SLA.",
-    "Developed DTOs and DAOs for data optimization, created RESTful APIs and passed data as JSON seamlessly between systems, improved cross-platform communication. Used Postman for API testing",
-    "Maintained and configured applications inside containers (EC2), generated and configured infrastructure using IaC (CloudFormation template) ",
-    "Built lookup tables on databases, refactored APIs for faster performance. Configured email services including servers, debugging using telnet and SMTP protocols.",
-  ],
+      "Implemented automated CI/CD pipelines using AWS CodePipeline, CodeBuild, and CodeDeploy, reducing deployment times and ensuring consistent code quality, maintaining 99.9% SLA.",
+      "Developed DTOs and DAOs for data optimization, created RESTful APIs and passed data as JSON seamlessly between systems, improved cross-platform communication. Used Postman for API testing",
+      "Maintained and configured applications inside containers (EC2), generated and configured infrastructure using IaC (CloudFormation template) ",
+      "Built lookup tables on databases, refactored APIs for faster performance. Configured email services including servers, debugging using telnet and SMTP protocols.",
+    ],
   },
 ];
 
@@ -122,7 +123,11 @@ function CVTimeline() {
   };
 
   return (
-    <>
+    <section className="cv-section">
+      <div className="section-heading">
+        <h1>Education and Experience</h1>
+      </div>
+
       <section className="cv-timeline" id="cv-timeline-top">
         {/* Timeline */}
         <div className="timeline-container">
@@ -145,9 +150,8 @@ function CVTimeline() {
             {experiences.map((experience, index) => (
               <button
                 key={experience.id}
-                className={`timeline-year ${
-                  selectedIndex === index ? "active" : ""
-                }`}
+                className={`timeline-year ${selectedIndex === index ? "active" : ""
+                  }`}
                 onClick={() => setSelectedIndex(index)}
               >
                 {experience.year}
@@ -165,10 +169,15 @@ function CVTimeline() {
           <p className="timeline-company">{selectedExperience.company}</p>
 
           <div className="timeline-heading">
-              {selectedExperience.logo && (
-              <img className="institution-logo" src={selectedExperience.logo} alt={`${selectedExperience.company} logo`} draggable={false}/>
-  )}
-  </div>
+            {selectedExperience.logo && (
+              <img
+                className="institution-logo"
+                src={selectedExperience.logo}
+                alt={`${selectedExperience.company} logo`}
+                draggable={false}
+              />
+            )}
+          </div>
 
           <p className="timeline-description">
             {selectedExperience.description}
@@ -212,12 +221,11 @@ function CVTimeline() {
               {experience.details.map((paragraph, index) => (
                 <p key={index}>{paragraph}</p>
               ))}
-
             </article>
           );
         })}
       </section>
-    </>
+    </section>
   );
 }
 

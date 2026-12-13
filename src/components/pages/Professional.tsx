@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import CVTimeline from "../CVTimeline";
 import Skills from "../Skills";
+import Certifications from "../Certifications";
 
 function Professional() {
   const [searchParams] = useSearchParams();
@@ -32,15 +33,15 @@ function Professional() {
 
       <nav className="top-navigation">
 
-  <Link to="/" className="home-icon" aria-label="Return to character selection" title="Character selection">
-    ⌂
-  </Link>
+        <Link to="/" className="home-icon" aria-label="Return to character selection" title="Character selection">
+          ⌂
+        </Link>
 
-  <Link to={`/personal?name=${encodeURIComponent(name)}`} className="switch-link">
-    Switch to Personal
-  </Link>
+        <Link to={`/personal?name=${encodeURIComponent(name)}`} className="switch-link">
+          Switch to Personal
+        </Link>
 
-</nav>
+      </nav>
       <section className="professional-content">
         <div className="hello-section">
           <h1>
@@ -70,10 +71,10 @@ function Professional() {
           <div className="about-content">
             <div className="about-main">
               <p>
-               Cloud-focused Full Stack Developer with almost 5 years of experience building scalable web applications. 
-Specialist in Java Spring Boot, Python, AWS, NodeJS, PostgreSQL and Microservices with a background in 
-ServiceNow and DevOps. Proven track record of delivering internal tools and optimizing cloud infrastructure for 
-large-scale corporate environments.
+                Cloud-focused Full Stack Developer with almost 5 years of experience building scalable web applications.
+                Specialist in Java Spring Boot, Python, AWS, NodeJS, PostgreSQL and Microservices with a background in
+                ServiceNow and DevOps. Proven track record of delivering internal tools and optimizing cloud infrastructure for
+                large-scale corporate environments.
               </p>
             </div>
 
@@ -94,23 +95,12 @@ large-scale corporate environments.
           </div>
         </section>
 
-        {/* Skills */}
         <Skills />
 
-        {/* CV */}
-        <section className="cv-section">
+        <CVTimeline />
 
-  <div className="section-heading">
-
-    <h1>
-      Education and Experience
-    </h1>
-  </div>
-
-  <CVTimeline />
-
-</section>
-
+        <Certifications />
+        
       </section>
     </main>
   );
