@@ -3,7 +3,6 @@ import { Link, useSearchParams } from "react-router-dom";
 import CVTimeline from "../CVTimeline";
 import Skills from "../Skills";
 import Certifications from "../Certifications";
-import Contact from "../Contact";
 
 function Professional() {
   const [searchParams] = useSearchParams();
@@ -107,8 +106,6 @@ function Professional() {
         <CVTimeline />
 
         <Certifications />
-
-        <Contact page="professional"/>
 
       </section>
     </main>
