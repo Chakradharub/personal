@@ -3,6 +3,7 @@ import { Link, useSearchParams } from "react-router-dom";
 import CVTimeline from "../CVTimeline";
 import Skills from "../Skills";
 import Certifications from "../Certifications";
+import Contact from "../Contact";
 
 function Professional() {
   const [searchParams] = useSearchParams();
@@ -77,7 +78,7 @@ function Professional() {
               </p>
               <p>
                 I love solving problems...because it sometimes just drives me mad if I can't. I sit at the screen and I stare, until I find the bug, even if it is as stupid as a missing semi-colon.
-                I love playing around with code sometimes (try to change the name in the url to any random string, or try removing it completely)
+                I love playing around with code and come up with differnt solutions for each problem.
               </p>
               <p>
                 This is my professional section, a brief description of my professional achievements. If you want to know me personally, click on the button on the top right corner.
@@ -106,6 +107,8 @@ function Professional() {
         <CVTimeline />
 
         <Certifications />
+
+        <Contact page="professional"/>
 
       </section>
     </main>
