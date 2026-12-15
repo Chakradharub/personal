@@ -25,8 +25,7 @@ function Personal() {
         </h1>
 
         <p className="personal-introduction">
-          This is where I talk about who I am outside of my
-          professional life.
+          Work in progess. Coming soon...
         </p>
 
         <section className="personal-section">
@@ -36,9 +35,7 @@ function Personal() {
           </h2>
 
           <p>
-            Write about yourself here. This could include your
-            interests, hobbies, passions, travel, music,
-            photography, or anything else you'd like people to know.
+            blah blah blah...
           </p>
 
         </section>
@@ -50,8 +47,7 @@ function Personal() {
           </h2>
 
           <p>
-            Add whatever you want here about your life outside
-            your career.
+            blah blah blah...
           </p>
 
         </section>

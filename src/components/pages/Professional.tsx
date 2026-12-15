@@ -53,7 +53,7 @@ function Professional() {
           </h1>
 
           <p className="intro-text">
-            Welcome to The Matrix. This is my professional page.
+            I am your host, <strong>U.B.Chakradhar</strong>. This is my professional page. Welcome to The Matrix.
           </p>
 
         </div>
@@ -71,10 +71,16 @@ function Professional() {
           <div className="about-content">
             <div className="about-main">
               <p>
-                Cloud-focused Full Stack Developer with almost 5 years of experience building scalable web applications.
-                Specialist in Java Spring Boot, Python, AWS, NodeJS, PostgreSQL and Microservices with a background in
-                ServiceNow and DevOps. Proven track record of delivering internal tools and optimizing cloud infrastructure for
-                large-scale corporate environments.
+                Hey everyone, I am Chakradhar a Cloud-focused Full Stack Developer with almost 5 years of experience building scalable web applications.
+                I specialize in Java Spring Boot, Python, AWS, NodeJS, PostgreSQL and Microservices with a background in ServiceNow and DevOps. 
+                I have worked in co-orporate environment for almost 5 years now, building scalable applications.
+              </p>
+              <p>
+                I love solving problems...because it sometimes just drives me mad if I can't. I sit at the screen and I stare, until I find the bug, even if it is as stupid as a missing semi-colon.
+                I love playing around with code sometimes (try to change the name in the url to any random string, or try removing it completely)
+              </p>
+              <p>
+                This is my professional section, a brief description of my professional achievements. If you want to know me personally, click on the button on the top right corner.
               </p>
             </div>
 
@@ -89,7 +95,7 @@ function Professional() {
               </div>
               <div className="detail">
                 <span>Experience </span>
-                <strong>Almost 5 Years</strong>
+                <strong>5 Years</strong>
               </div>
             </div>
           </div>
@@ -100,7 +106,7 @@ function Professional() {
         <CVTimeline />
 
         <Certifications />
-        
+
       </section>
     </main>
   );

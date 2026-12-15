@@ -28,7 +28,7 @@ const experiences: Experience[] = [
     details: [
       "Completed my Bachelor in Technology (BTech) in Electronics and Telecommunication.",
       "Project completed during this time: Speaker Diarizationusing Machine Learning - This project takes in an audio sample as input and separates it into different number of audio output, each audio containing the speech of every unique speaker in the input ",
-      "Identified different speakers using Hidden Markov Chains (HMMs), then used Macine learning to separate and sort them",
+      "You separate the speakers based on the amplitude and frequency, then identify different speakers and clsuter them using Hidden Markov Models (HMMs). Also identify the noise so that they can be removed using additional noise filters",
     ],
   },
   {
@@ -83,7 +83,7 @@ const experiences: Experience[] = [
     details: [
       "Completed my Masters in Science (M.S.) in Computer Science.",
       "Project completed during this time: Optimization of cold start in FaaS in cloud development - This project aims to optimize the cold start process in serverless cloud technology (FaaS) so that latency time in the processing of the initial request can be reduced.",
-      "Makes use of asynchronized functions, schedule jobs and caching to reduce the cold starts",
+      "Created an environment using EC2s which had lambda functions running in them. Then made use of asynchronized functions, schedule jobs and various caching mechanisms on AWS to reduce the cold starts of the functions",
     ],
   },
   {

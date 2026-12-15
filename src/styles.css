@@ -295,7 +295,7 @@ body {
 .intro-text {
   margin-top: 35px;
   color: #777;
-  font-size: 18px;
+  font-size: 22px;
 }
 
 /* ========================================
@@ -389,9 +389,9 @@ body {
 .personal-page {
   min-height: 100vh;
   background:
-    radial-gradient(circle at 70% 10%,
-      #241b2e 0%,
-      #080609 45%,
+    radial-gradient(circle at 50% 0%,
+      #172019 0%,
+      #070807 45%,
       #000 100%);
 }
 
@@ -403,7 +403,7 @@ body {
 }
 
 .section-label {
-  color: #a78bfa;
+  color: #00ff66;
   letter-spacing: 5px;
   font-size: 12px;
 }
